@@ -27,7 +27,7 @@ Next.js 15 (App Router, plain JavaScript) · React 19 · Tailwind CSS 4 · TanSt
 2. Start the frontend:
 
    ```bash
-   cp .env.example .env.local       # set NEXT_PUBLIC_API_URL if the API is not on :8081
+   echo "NEXT_PUBLIC_API_URL=http://localhost:8081" > .env.local   # API address
    npm install
    npm run dev                      # http://localhost:3000
    ```
